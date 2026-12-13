@@ -8,9 +8,6 @@
   <a href="https://www.linkedin.com/in/divyansh-pandey-b64b8a34a">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://www.instagram.com/divyansh_clickks/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
   <a href="https://github.com/pandeyji0070?tab=repositories">
     <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
@@ -20,13 +17,13 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Computer Science student** (GU '29) and a **Python enthusiast** who likes starting from a problem someone actually has and working backwards to the software that fixes it. My projects sit across AI detection, care coordination and voice-first learning: find where AI genuinely helps, then build the product around it.
+I'm a **Computer Science student at Galgotias University (Class of 2029)** and a developer focused on practical software: Python and FastAPI backends, TypeScript and React applications, and AI features that solve real user problems. I build projects across elder care, Hindi-first learning, and responsible AI.
 
-- 🚀 **Team Lead** of hackathon team **STARTEND**
-- 🐍 Most at home in **Python**, building backends with **FastAPI**
-- 🧠 Exploring AI for social good: elder care, education and safety
-- 🗣️ Building interfaces that work in **Hindi** and on a basic phone
-- 📍 Based in Greater Noida, Uttar Pradesh, India
+- 🚀 Lead the hackathon team **STARTEND**
+- 🐍 Build backend services with **Python** and **FastAPI**
+- ⚛️ Develop user-facing applications with **TypeScript** and **React**
+- 🗣️ Interested in accessible, Hindi-first learning tools
+- 📍 Greater Noida, Uttar Pradesh, India
 
 ---
 
@@ -49,6 +46,7 @@ I'm a **Computer Science student** (GU '29) and a **Python enthusiast** who like
 - Quick quizzes and homework dictation, saved on the device
 - **Works offline** after the first load; no login, no backend, no paid API
 - **React, TypeScript, Vite, Web Speech API, Docker**
+- [Build status](https://github.com/pandeyji0070/VaaniSaathi/actions/workflows/build.yml)
 
 ---
 
@@ -94,18 +92,14 @@ I'm a **Computer Science student** (GU '29) and a **Python enthusiast** who like
 
 ---
 
-## 💼 Experience
+## 🧩 What I'm Building
 
-**🚀 Team Lead** — Team STARTEND
-`Present` · Leads the team through hackathon problem statements
+- **ELDERCARE AI** — care coordination and medication management
+- **VaaniSaathi** — voice-first, Hindi science learning
+- **SHADOW** — video analysis prototype, in active development
 
-**🛠️ Independent Builder** — Personal projects
-`Present` · ELDERCARE AI, VaaniSaathi and SHADOW
+I also lead **STARTEND**, a hackathon team.
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=pandeyji0070&label=Profile+Views&color=2F81F7&style=flat-square" alt="Profile views" />
-  <br/><br/>
-  <i>"Start from the problem. Build what helps."</i>
-</p>
+<p align="center"><i>Start from the problem. Build what helps.</i></p>
