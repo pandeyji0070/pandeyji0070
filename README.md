@@ -35,7 +35,7 @@ I'm a **Computer Science student at Galgotias University (Class of 2029)** and a
 - Separate dashboards for the **elderly user, caregiver and family**, all over the same care record
 - Medication schedules, dose tracking, an adherence calendar and PDF reports
 - **SOS emergency** interface, appointment management and caregiver alerts
-- **React, TypeScript, Express, Firebase Firestore, Gemini API** · deployed on Google Cloud Run
+- **React, TypeScript, Express, Firebase Firestore, Gemini API** · Cloud Run deployment workflow configured (not yet deployed)
 
 ---
 
